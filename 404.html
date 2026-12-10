@@ -61,6 +61,18 @@
         padding-bottom: env(safe-area-inset-bottom, 0px);
         padding-left: env(safe-area-inset-left, 0px);
       }
+      /* React Native Web text defaults to the system font: use the Korean editorial stack instead.
+         Texts that set their own fontFamily (monospace code) keep it. */
+      #root [class*="css-text"]:not([class*="r-fontFamily"]),
+      #root input,
+      #root textarea {
+        font-family: 'Pretendard', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      }
+      #root [class*="css-text"],
+      #root textarea {
+        word-break: keep-all;
+        overflow-wrap: anywhere;
+      }
       #root {
         display: flex;
         width: 100%;
@@ -76,6 +88,6 @@
   <body>
     <noscript>JavaScript is required to run PilotDeck.</noscript>
     <div id="root"></div>
-  <script src="/pilotdeck/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/pilotdeck/_expo/static/js/web/__common-4a6931e0ace6dba41d667b28292e14cd.js" defer></script><script src="/pilotdeck/_expo/static/js/web/entry-5ff8275cc15de0d17f34d63b43da5674.js" defer></script>
+  <script src="/pilotdeck/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/pilotdeck/_expo/static/js/web/__common-5c4fb0ce0fd173bf0741f0e20e084d22.js" defer></script><script src="/pilotdeck/_expo/static/js/web/entry-e5914ba8dd92d99d5a95c1721fb2d18f.js" defer></script>
 </body>
 </html>
